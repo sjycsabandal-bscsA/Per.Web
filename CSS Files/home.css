@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Lexend:wght@100..900&family=Life+Savers:wght@400;700;800&display=swap');
+
+/* RESET*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* GENERAL STYLES*/
+body {
+    font: 1rem sans-serif;
+    min-height: 100dvh;
+    font-family: "Lexend", sans-serif;
+    background-color: #fffefc;
+    display: flex;
+    flex-direction: column; 
+    
+}
+
+header, 
+footer { 
+    position: sticky;
+    background-color: #e55858ae;
+    color: #fffefc;
+    text-align: center;
+   /* Create a wide gradient */
+    background: linear-gradient(90deg, #dc3b3b, #ffca56, #48dbfb, #f84f4f);
+    background-size: 300% 300%;
+    
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+
+header {
+    top: 0;
+}
+
+
+#home {   
+     text-shadow: 1px 0px .1px #8931313d;
+     /* Create a wide gradient */
+    background: linear-gradient(90deg, #dc3b3b, #ffca56, #48dbfb, #f84f4f);
+    background-size: 300% 300%;
+    
+    /* Clip the background to the text shape */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+
+}
+
+.link {
+    color: #0f3132;
+    text-decoration: none;
+}
+
+.link:visited {
+    color: #0f3132;
+}
+
+
+.link:hover {
+    /* Create a wide gradient */
+    background: linear-gradient(90deg, #f86161, #ffca56, #48dbfb, #ff6b6b);
+    background-size: 300% 300%;
+    
+    /* Clip the background to the text shape */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+
+nav{
+    background-color: #ffffff;
+    color: #571ab2;
+    padding: 0.5em;
+    border-bottom: 2px solid #0f3132;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Webname {
+    font-family: "Fuzzy Bubbles", sans-serif;
+    padding: 1rem;
+    text-align: center;
+}
+
+footer {
+    bottom: 0;
+}
+
+.container {
+    flex-grow: 1;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    position: relative;      /* keeps the floating notification in place */
+    padding: 1rem; 
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+/* notif banner  */
+.welcome-banner {
+    position: absolute;
+    inset: 1rem 0 auto;       /* Shorthand for top: 1rem, left: 0, right: 0 */
+    margin-inline: auto;      
+    z-index: 100;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    width: min(92%, 520px);   /* Combines width: 92% and max-width: 520px */
+    background: #fff;
+    color: #0f3132;
+    border: solid #0f3132;
+    border-width: 2px 2px 2px 6px;
+    border-left-color: #f8e948;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    box-shadow: 4px 4px 10px #495d5e30;
+    font: 0.9rem/1.4 "Lexend", sans-serif;
+}
+
+/* Mobile-specific adjustments 4 smol screens */
+@media (max-width: 600px) {
+    .welcome-banner {
+        top: 0.75rem;
+        width: 94%;
+        padding: 0.65rem 0.85rem;
+        font-size: 0.82rem;  /* Slightly more compact text for phones */
+    }
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #0f3132;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0 0.25rem;
+    transition: color 0.2s ease;
+}
+
+.close-btn:hover {
+    color: #dc3b3b; /* Matches header gradient red */
+}
+
+/* for responsiveness */
+.container img {
+    display: block;
+    max-width: 90%;          /* Prevents overflow on small phone screens */
+    max-height: 70vh;        /* Ensures tall images still fit vertically on mobile screens*/
+    height: auto;
+    width: auto;
+}

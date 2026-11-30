@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Lexend:wght@100..900&family=Life+Savers:wght@400;700;800&display=swap');
+
+/* RESET*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: clip; /* Prevents sideways scrolling WITHOUT breaking position: sticky */
+}
+
+
+/* GENERAL STYLES*/
+body {
+    font: 1rem sans-serif;
+    min-height: 100dvh;
+    font-family: "Lexend", sans-serif;
+    background-color: #f5f5f5;
+    display: flex;
+    flex-direction: column; 
+    
+}
+
+header, 
+footer { 
+    position: sticky;
+    z-index: 100; /* Keeps header and footer above all bulletin board pins and notes */
+    background-color: #e55858ae;
+    color: #fffefc;
+    text-align: center;
+    background: linear-gradient(90deg, #dc3b3b, #ffca56, #48dbfb, #f84f4f);
+    background-size: 300% 300%;
+    animation: gradientShift 4s ease infinite;
+}
+
+
+
+header {
+    top: 0;
+    
+}
+
+
+#about {   
+     text-shadow: 1px 0px .1px #8931313d;
+     /* Create a wide gradient */
+    background: linear-gradient(90deg, #dc3b3b, #ffca56, #48dbfb, #f84f4f);
+    background-size: 300% 300%;
+    
+    /* Clip the background to the text shape */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+
+}
+
+.link {
+    color: #0f3132;
+    
+    text-decoration: none;
+}
+
+.link:visited {
+    color: #0f3132;
+}
+
+
+.link:hover {
+    /* Create a wide gradient */
+    background: linear-gradient(90deg, #f86161, #ffca56, #48dbfb, #ff6b6b);
+    background-size: 300% 300%;
+    
+    /* Clip the background to the text shape */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+
+nav{
+    background-color: #ffffff;
+    color: #571ab2;
+    padding: 0.5em;
+    border-bottom: 2px solid #0f3132;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+main {
+    flex-grow: 1;
+    width: 100%;        /* Forces main to match the phone screen width */
+    max-width: 100vw;   /* Prevents main from growing wider than the viewport */
+    padding: 0 1rem;    /* Adds safe breathing room on the left/right edges */
+
+}
+
+.Webname {
+    font-family: "Fuzzy Bubbles", sans-serif;
+    padding: 1rem;
+    text-align: center;
+}
+
+footer {
+    bottom: 0;
+}
+
+/* below is content at main */
+
+
+
+/* BULLETIN BOARD CONTAINER */
+.bulletin-board {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    margin: 1.5rem auto; /* Removed side margin since main now handles side padding */
+    padding: 2rem 1.25rem;
+    background-color: #e6c29f;
+    background-image: radial-gradient(#c99e75 1.5px, transparent 1.5px);
+    background-size: 16px 16px;
+    border: 6px solid #8c5a32;
+    outline: 2px solid #0f3132;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(15, 49, 50, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* SHARED NOTE CARD STYLES */
+.board-note {
+  position: relative;
+  padding: 1.5rem;
+  border: 2px solid #0f3132;
+  box-shadow: 4px 4px 0 rgba(15, 49, 50, 0.2);
+}
+
+.board-note :is(h2, h3) {
+  font-family: "Fuzzy Bubbles", sans-serif;
+  color: #0f3132;
+  margin-bottom: 0.75rem;
+}
+
+.board-note p {
+  color: #1f292a;
+  line-height: 1.6;
+}
+
+/* 1. INTRODUCTIONS PAPER */
+.intro-note {
+  background: #fffefc;
+  border-radius: 4px;
+  transform: rotate(-0.6deg);
+}
+
+/* 2. IMAGE / SCREENSHOT FRAME */
+.image-note {
+  background: #fff;
+  padding: 1rem 1rem 1.25rem;
+  text-align: center;
+  transform: rotate(0.5deg);
+}
+
+.image-note img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #0f3132;
+  border-radius: 4px;
+}
+
+.image-note figcaption {
+  margin-top: 0.75rem;
+  font: 0.9rem "Fuzzy Bubbles", sans-serif;
+  color: #555;
+}
+
+/* 3. DISCLAIMER STICKY NOTE */
+.disclaimer-note {
+  background: #ffd270;
+  max-width: 90%;
+  align-self: center;
+  transform: rotate(-1deg);
+}
+
+/* DECORATIVE PINS & TAPE */
+.pin, .tape {
+  position: absolute;
+  left: 50%;
+}
+
+.pin {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #0f3132;
+  top: 12px;
+  transform: translateX(-50%);
+  box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+.pin-red { background: #dc3b3b; }
+.pin-blue { background: #48dbfb; top: -9px; }
+
+.tape {
+  width: 110px;
+  height: 26px;
+  background: rgba(255, 255, 255, 0.65);
+  border-inline: 1px dashed rgba(15, 49, 50, 0.2);
+  top: -13px;
+  transform: translateX(-50%) rotate(-2deg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+#me {
+    display: block;
+    text-align: right;
+}
+/* RESPONSIVE ADJUSTMENTS */
+@media (max-width: 600px) {
+  .bulletin-board {
+    margin: 1.5rem auto; /* Keeps it centered instead of pushing it 1rem to the right */
+    padding: 2rem 1rem;
+    border-width: 5px;
+  }
+
+  .board-note {
+    transform: none;
+  }
+}
+
+

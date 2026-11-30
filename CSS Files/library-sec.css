@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Lexend:wght@100..900&family=Life+Savers:wght@400;700;800&display=swap');
+
+
+/* RESET*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* GENERAL STYLES*/
+body {
+    font: 1rem;
+    min-height: 100dvh;
+    font-family: "Lexend", sans-serif;
+    background-color: whitesmoke;     
+}
+
+header, 
+footer { 
+    position: sticky;
+    background-color: #e55858ae;
+    background-image: radial-gradient(#e55858ae, #9e3725);
+    color: #fffefc;
+    text-align: center;
+     /* Create a wide gradient */
+    background: linear-gradient(90deg, #dc3b3b, #ffca56, #48dbfb, #f84f4f);
+    background-size: 300% 300%;
+       
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+header {
+    top: 0;
+}
+
+
+#corner {
+    text-shadow: 1px 0px .1px #8931313d;
+      /* Create a wide gradient */
+    background: linear-gradient(90deg,  #f84f4f, #ffca56, #48dbfb,#dc3b3b);
+    background-size: 300% 300%;
+    
+    /* Clip the background to the text shape */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.link {
+    color: #0f3132;
+    text-decoration: none;
+}
+
+.link:visited {
+    color: #0f3132;
+}
+
+
+.link:hover {
+    /* Create a wide gradient */
+    background: linear-gradient(90deg, #f86161, #ffca56, #48dbfb, #ff6b6b);
+    background-size: 300% 300%;
+    
+    /* Clip the background to the text shape */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+nav{
+    background-color: #ffffff;
+    color: #571ab2;
+    padding: 0.5em;
+    border-bottom: 2px solid #00f7ff;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Webname {
+    font-family: "Fuzzy Bubbles", sans-serif;
+    padding: 1rem;
+    text-align: center;
+}
+footer {
+    bottom: 0;
+}
+
+
+/* this is just where i do what's on top of the cards.*/
+
+.box-container {
+    display:flex;
+    justify-content: center;
+    margin-top: 50px;
+    font-size: 1rem;
+}
+
+.box-container{
+    background: linear-gradient(90deg, #f86161, #ffca56, #48dbfb, #ff6b6b);
+    background-size: 300% 300%;
+    
+    /* Clip the background to the text shape */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+
+
+
+
+
+
+
+/* Below will be the card magic happns T-T */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    width: 325px;
+    background-color: #fbffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(0,0,0,0.2);
+    margin: 20px; 
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card-content {
+    padding: 1rem;
+}
+
+.card-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+     /* Create a wide gradient */
+    background: linear-gradient(90deg, #f86161, #ffca56, #48dbfb, #ff6b6b);
+    background-size: 300% 300%;
+    
+    /* Clip the background to the text shape */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.card-content p {
+    color: #666;
+    font-size: 0.8rem;
+    line-height: 1.3;
+    text-align: justify;
+}
+
+.card-content .btn {
+    display: inline-block;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 16px;
+    color: #ffffff;
+}
+
+.btn:hover {
+     /* Create a wide gradient */
+    background: linear-gradient(90deg, #f86161, #ffca56, #48dbfb, #ff6b6b);
+    background-size: 300% 300%;
+
+    /* Apply the animation */
+    animation: gradientShift 2s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+.btn{
+    color: #1E272E;
+     /* Create a wide gradient */
+    background: linear-gradient(90deg, #F8F9FA, #7c7c7c,#F8F9FA);
+    background-size: 300% 300%;
+
+    
+    /* Apply the animation */
+    animation: gradientShift 8s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+
+

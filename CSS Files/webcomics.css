@@ -1,0 +1,359 @@
+@import url('https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Lexend:wght@100..900&family=Life+Savers:wght@400;700;800&display=swap');
+
+/* RESET*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font: 1rem;
+    min-height: 100vh;
+    font-family: "Lexend", sans-serif;
+    background-color: whitesmoke;  
+}
+
+header, 
+footer { 
+    position: sticky;
+     z-index: 100; /*tweaks*/
+    background-color: #e55858ae;
+    background-image: radial-gradient(#e55858ae, #9e3725);
+    color: #fffefc;
+    text-align: center;
+     /* Create a wide gradient */
+    background: linear-gradient(90deg, #dc3b3b, #ffca56, #48dbfb, #f84f4f);
+    background-size: 300% 300%;
+       
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+header {
+    top: 0;
+}
+
+
+#corner {
+    text-shadow: 1px 0px .1px #8931313d;
+      /* Create a wide gradient */
+    background: linear-gradient(90deg,  #f84f4f, #ffca56, #48dbfb,#dc3b3b);
+    background-size: 300% 300%;
+    
+    /* Clip the background to the text shape */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+.link {
+    color: #0f3132;
+    text-decoration: none;
+}
+
+.link:visited {
+    color: #0f3132;
+}
+
+
+.link:hover {
+    /* Create a wide gradient */
+    background: linear-gradient(90deg, #f86161, #ffca56, #48dbfb, #ff6b6b);
+    background-size: 300% 300%;
+    
+    /* Clip the background to the text shape */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+    /* Apply the animation */
+    animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+nav{
+    position: sticky; /* tweaks*/
+    top: 38px;
+    z-index: 99; /*keeps this above the grid*/
+    background-color: #ffffff;
+    color: #571ab2;
+    padding: 0.5em;
+    border-bottom: 2px solid #00f7ff;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+footer {
+    bottom: 0;
+}
+
+
+/* ~ Below are the contents inside the main, shows all the novels*/
+
+
+/* The Bookshelf Container */
+.library-grid {
+  display: grid;
+  /* 3 equal columns like Wattpad mobile */
+  grid-template-columns: repeat(3, 1fr); 
+  /* Horizontal and vertical spacing between books */
+  gap: 20px 12px; 
+  padding: 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: whitesmoke;
+  min-height: 84.5vh;
+  align-content: start; 
+  
+}
+
+/* Responsive expansion for small phones, tablets and desktops */
+
+@media (max-width: 380px) {
+  .modal-cover,
+  .modal-cover-wrapper {
+    width: 110px;
+  }
+}
+
+@media (min-width: 600px) {
+  .library-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px 16px;
+  }
+}
+
+@media (min-width: 900px) {
+  .library-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+
+/* ~Individual Story Card */
+.story-card {
+  display: flex;
+  flex-direction: column;
+  /* Prevents long titles from breaking the grid column width */
+  min-width: 0; 
+}
+
+/* Cover Container (handles rounding & overlays) */
+.cover-wrapper {
+  position: relative;
+  width: 100%;
+  /* Standard book cover ratio (approx. 256x400 or 2:3) */
+  aspect-ratio: 2 / 3; 
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #2a2a2a;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  margin-bottom: 8px;
+}
+
+.story-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Title & Metadata Typography */
+.story-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0 0 4px 0;
+  color: #121212;
+  
+  /* Clamps title to 2 lines with '...' like Wattpad */
+  display: -webkit-box;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.story-author {
+  font-size: 0.75rem;
+  color: #6f6f6f;
+  margin: 0;
+  
+  /* Single-line truncation */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/*  ~ STORY DETAIL POPUP MODAL */
+
+/* Make thy existing .story-card clickable  UwU */
+.story-card {
+  cursor: pointer;
+  transition: transform 0.15s ease;
+   -webkit-tap-highlight-color: transparent; /*makes the troublesome blue highlight thingy on the phone to dissapear when you tap it */
+}
+
+.story-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Modal Container */
+.story-modal {
+  margin: auto;
+  border: none;
+  border-radius: 12px;
+  padding: 0;
+  max-width: 460px;
+  width: 90%;
+  background: #ffffff;
+  color: #121212;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* Darkened background overlay */
+.story-modal::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(2px);
+}
+
+/* Smooth entrance animation */
+.story-modal[open] {
+  animation: modalPop 0.2s ease-out;
+}
+
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal-content {
+  position: relative;
+  padding: 24px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: #6f6f6f;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: #121212;
+}
+
+/* Top Section: Cover + Title/Status */
+.modal-header {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.modal-cover {
+  width: 130px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+.modal-meta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Status Pill (Completed vs Ongoing) */
+.status-badge {
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+  background-color: #e6f7ed;
+  color: #0d8a45;
+}
+
+.status-badge.ongoing {
+  background-color: #fff0e6;
+  color: #ff500a; /* Matches your progress bar orange */
+}
+
+.modal-title {
+  font-size: 1.15rem;
+  margin: 0 0 4px 0;
+  line-height: 1.25;
+}
+
+.modal-author,
+.modal-parts {
+  font-size: 0.85rem;
+  color: #6f6f6f;
+  margin: 2px 0;
+}
+
+/* Tag Pills */
+.modal-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.tag-pill {
+  font-size: 0.75rem;
+  background: #f2f2f2;
+  color: #444;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* Synopsis Text */
+.modal-synopsis {
+  text-align: justify; /*i added this*/
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #333333;
+  margin: 0;
+  max-height: 180px;
+  overflow-y: auto;
+}
