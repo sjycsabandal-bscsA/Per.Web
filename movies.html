@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Per.Web</title>
+    <link rel="stylesheet" href="CSS Files/webnovels.css">
+    <link rel="icon" href="img/icon.png">
+    <script src="Javascript files/Webn.js" defer></script>
+</head>
+<body>
+    
+<header> 
+    <h1 class="Webname"> Movies </h1>
+    <nav> 
+        <a href="library-sec.html" id="corner" class="link" title="Go back to previous page"> ❮❮ Go back </a>
+    </nav>
+</header>
+
+      <main class="library-grid">
+
+        <!--because i'm rushing just repeat the same code as the webnovel.html, data-status will be how long the movie is-->
+        <!-- mov1 -->
+        <article 
+            class="story-card"
+            data-title="Belle"
+            data-author="Mamoru Hosoda | Studio Chizu"
+            data-cover="img/Belle1.png"
+            data-status="121 minutes"
+            data-parts=""
+            data-tags="Musical, Sci-Fi, Anime"
+            data-synopsis="The plot follows high schooler Suzu Naito, who escapes her grief and isolation by entering the virtual world 'U' as the global singing sensation Belle, only to get drawn into a Beauty and the Beast-inspired quest to rescue a mysterious, bruised dragon avatar.">
+
+            <div class="cover-wrapper">
+            <img src="img/Belle.jpg" alt="Movie Poster" class="story-cover">
+            </div>
+            <h3 class="story-title">Belle</h3>
+            <p class="story-author">Mamoru Hosoda</p>
+        </article>
+        
+        <!-- mov2 -->
+        <article 
+            class="story-card"
+            data-title="White Snake 2: The Tribulation of the Green Snake"
+            data-author="Amp Wong & Damao | Light Chaser Animation Studios"
+            data-cover="img/GreenSnake1.jpg"
+            data-status="132 minutes"
+            data-parts=""
+            data-tags="Adventure, Fantasy, Martial Arts, Demons"
+            data-synopsis="After the monk Fahai seals the white snake demon Blanca beneath a pagoda, her sister Xiao Qing (Green Snake) is banished to Asura City, a modern-dystopian purgatory filled with souls trapped by their lingering obsessions. Stripped of her demonic powers, Xiao Qing must survive the realm's recurring natural disasters and warring factions alongside a mysterious masked man with amnesia as she fights to escape and rescue her sister.">
+
+            <div class="cover-wrapper">
+            <img src="img/GreenSnake.jpg" alt="Movie Poster" class="story-cover">
+            </div>
+            <h3 class="story-title">Green Snake</h3>
+            <p class="story-author">Amp Wong & Damao</p>
+        </article>
+        
+        <!-- mov3 -->
+        <article 
+            class="story-card"
+            data-title="Ne Zha"
+            data-author="Jiaozi | Chengdu Cocoa Bean Animation & Beijing Enlight Pictures"
+            data-cover="img/Nezha1.jpg"
+            data-status="110 minutes"
+            data-parts=""
+            data-tags="Fantasy, Action, Comedy, Martial Arts"
+            data-synopsis="A jealous schemer switches two cosmic essences, causing military commander Li Jing's son to be born as the reincarnation of a destructive Demon Orb instead of the heroic Spirit Pearl. Feared and ostracized by his hometown&mdash;and cursed to be destroyed by heavenly lightning on his third birthday&mdash;young Ne Zha grows up confined and misunderstood, befriending only the dragon prince Ao Bing. When prejudice and manipulation push their fates toward disaster, Ne Zha defies his predetermined destiny to save the very people who rejected him.">
+
+            <div class="cover-wrapper">
+            <img src="img/Nezha.jpg" alt="Movie Poster" class="story-cover">
+            </div>
+            <h3 class="story-title">Ne Zha</h3>
+            <p class="story-author">Jiaozi</p>
+        </article>
+        
+        <!-- mov4 -->
+        <article 
+            class="story-card"
+            data-title="Alice Through the Looking Glass"
+            data-author="Walt Disney Pictures, Tim Burton Productions, Team Todd, & Roth Films"
+            data-cover="img/alice.jpg"
+            data-status="113 minutes"
+            data-parts=""
+            data-tags="Fantasy, Time-Travel, Adventure, Family, Mystery, Live-Action, Sequel"
+            data-synopsis="Alice Kingsleigh returns to Underland through a magical mirror to rescue the Mad Hatter from deep grief by stealing Time's Chronosphere and traveling into the past.">
+
+            <div class="cover-wrapper">
+            <img src="img/alice1.jpg" alt="Movie Poster" class="story-cover">
+            </div>
+            <h3 class="story-title">Alice Through the Looking Glass (2016)</h3>
+            <p class="story-author">Walt Disney Pictures</p>
+        </article>
+  
+ 
+ 
+
+
+
+
+  <!-- Add the data-* attributes to the rest of the story cards the same way,, add more if i feel like it lol -->
+
+
+  <!-- modal block -->
+<dialog id="story-modal" class="story-modal">
+  <div class="modal-content">
+    <button id="close-modal" class="close-btn" aria-label="Close modal">&times;</button>
+    
+    <div class="modal-header">
+      <img id="modal-cover" src="" alt="Cover" class="modal-cover">
+      <div class="modal-meta">
+        <span id="modal-status" class="status-badge">Completed</span>
+        <h2 id="modal-title" class="modal-title">Story Title</h2>
+        <p id="modal-author" class="modal-author">by author_name</p>
+        <p id="modal-parts" class="modal-parts">Parts / Info</p>
+      </div>
+    </div>
+
+    <div id="modal-tags" class="modal-tags"></div>
+    <p id="modal-synopsis" class="modal-synopsis"></p>
+  </div>
+</dialog>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  <!-- Repeat .story-card for more items -->
+</main>
+
+
+
+    <footer> 
+        <p>&copy; Disclaimer: I do not own any of the featured web novels, webcomics, games, movies, anime, or promotional images; all rights belong to their respective owners. Only the website design, favicon, and my personal commentary are my own creations.</p>
+    </footer>
+
+
+
+
+</body>
+</html>
+

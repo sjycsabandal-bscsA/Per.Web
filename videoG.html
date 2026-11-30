@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Per.Web</title>
+    <link rel="stylesheet" href="CSS Files/videoG.css">
+    <link rel="icon" href="img/icon.png">
+    <script src="Javascript files/videoG.js" defer></script>
+</head>
+<body>
+    
+
+<header> 
+    <h1 class="Webname"> Video-Games </h1>
+    <nav> 
+        <a href="library-sec.html" id="corner" class="link" title="Go back to previous page"> ❮❮ Go back </a>
+    </nav>
+</header>
+
+<main class="library-grid">
+
+
+            <!-- game1 -->
+            <div class="story-card"
+                data-title="Stardew Valley"
+                data-author="ConcernedApe"
+                data-cover="img/stardewvalley.jpg"
+                data-covers="img/stardewvalley1.png, img/stardewvalley2.jpg, img/stardewvalley3.jpg, img/stardewvalley4.png, img/stardewvalley5.jpg, img/stardewvalley6.jpg, img/stardewvalley7.jpg, img/stardewvalley8.jpg"
+                data-status="Paid"
+                data-link="https://www.stardewvalley.net/"
+                data-tags="RPG, Indie, Adventure, Farm, Cozy, Romance, Simulation, Offline"
+                data-synopsis="Stardew Valley is an open-ended farm life simulation and role-playing video game created by Eric 'ConcernedApe' Barone, where you leave a corporate job to restore your late grandfather's rundown farm near Pelican Town. You start by inheriting a neglected plot of land in Stardew Valley. The local community center has fallen into disrepair, while the Joja Corporation threatens the town's traditional way of life. You can work to restore the community center and revitalize Pelican Town, or take a different path involving JojaMart.">
+            <div class="cover-wrapper">
+                <img src="img/stardewvalley.jpg" alt="Game Title" class="story-cover">
+            </div>
+            <h3 class="story-title">Stardew Valley</h3>
+            <p class="story-author">Concerned Ape</p>
+            </div>
+            
+            <!-- game2 -->
+            <div class="story-card"
+                data-title="Citampi Stories: RPG Love life"
+                data-author="Ikan Asin Production"
+                data-cover="img/CitampiMain.jpg"
+                data-covers="img/Citampi1.jpg, img/Citampi2.png, img/Citampi3.webp, img/Citampi4.jpg, img/Citampi5.jpg, img/Citampi6.jpg"
+                data-status="Free (with Optional In-app purchases)"
+                data-link="https://share.google/DaHOGBRV3g9r9k3Sj"
+                data-tags="RPG, Indie, Romance, Life Sim, Offline"
+                data-synopsis="You play as a young protagonist who moves to the town of Citampi with a strict deadline to work, earn money, and pay off your parents' debt. Along the way, you take on jobs, build stats, explore town areas, and form relationships.">
+            <div class="cover-wrapper">
+                <img src="img/CitampiMain.jpg" alt="Game Title" class="story-cover">
+            </div>
+            <h3 class="story-title">Citampi Stories: RPG Love life</h3>
+            <p class="story-author">Ikan Asin Production</p>
+            </div>
+            
+            <!-- game3 -->
+            <div class="story-card"
+                data-title="Our Life: Beginnings & Always"
+                data-author="GB Patch Games"
+                data-cover="img/OurlifeMAIN.jpg"
+                data-covers=" img/Ourlife2.jpg, img/Ourlife1.jpg, img/Ourlife3.jpg, img/Ourlife4.png, img/Ourlife5.jpg"
+                data-status="Free (with Optional Paid Additional DLC)"
+                data-link="https://gbpatch.itch.io/our-life"
+                data-tags="Visual Novel, Childhood-to-Adulthood, Romance, Amare"
+                data-synopsis="Our Life: Beginnings & Always is a cozy, choice-heavy visual novel where you grow up alongside your boy-next-door neighbor, Cove Holden, across four life stages spanning 15 years&mdash;from age eight to young adulthood. Set in the seaside town of Sunset Bird, the story starts when Cove’s dad pays you $20 to befriend his shy son, evolving from a childhood summer arrangement into a deeply customizable friendship or romance. With no 'bad endings', the game focuses on quiet, everyday moments and lets you tailor everything from your character’s appearance and pronouns to their personal quirks, comfort levels, and feelings toward Cove as you both navigate growing up.">
+            <div class="cover-wrapper">
+                <img src="img/OurlifeMAIN.jpg" alt="Game Title" class="story-cover">
+            </div>
+            <h3 class="story-title">Our Life: Beginnings & Always</h3>
+            <p class="story-author">GB Patch Games</p>
+            </div>
+            
+            <!-- game3 -->
+            <div class="story-card"
+                data-title="Kettle Street: Cosy Life Sim"
+                data-author="Assurepath Games"
+                data-cover="img/Kettlestreet.jpg"
+                data-covers="img/Kettlestreet1.webp, img/Kettlestreet2.webp, img/Kettlestreet3.webp, img/Kettlestreet4.webp, img/Kettlestreet5.webp, img/Kettlestreet6.webp, img/Kettlestreet7.webp, img/Kettlestreet8.webp, img/Kettlestreet9.webp, img/Kettlestreet10.webp"
+                data-status="Paid"
+                data-link="https://share.google/mT1aY7ktGoBAbxG85"
+                data-tags="Cozy, Life Sim"
+                data-synopsis="A cosy British life simulation game, set in a small town called Kettleby. You start with a mostly empty flat on Kettle Street, earn wages through playable jobs, pay rent, decorate your home, and get to know the neighbours.">
+            <div class="cover-wrapper">
+                <img src="img/Kettlestreet.jpg" alt="Game Title" class="story-cover">
+            </div>
+            <h3 class="story-title">Kettle Street: Cosy Life Sim</h3>
+            <p class="story-author">Assurepath Games</p>
+            </div>
+    
+
+
+
+
+
+            
+            <!-- Popup Modal (new one for this page)-->
+            <dialog id="story-modal" class="story-modal">
+            <div class="modal-content">
+                <button id="close-modal" class="close-btn" aria-label="Close modal">&times;</button>
+
+                <div class="modal-header">
+                <img id="modal-cover" class="modal-cover" src="" alt="Cover">
+                <div class="modal-meta">
+                    <span id="modal-status" class="status-badge">Free</span>
+                    <h2 id="modal-title" class="modal-title">Game Title</h2>
+                    <p id="modal-author" class="modal-author">by author_name</p>
+                </div>
+                </div>
+
+                <div id="modal-tags" class="modal-tags"></div>
+                <p id="modal-synopsis" class="modal-synopsis"></p>
+
+                <!-- Link btn Area  -->
+                <div id="modal-link-section" class="modal-link-section">
+                <p class="modal-cta-text">Are you interested? Click here to find the game</p>
+                <a id="modal-link-btn" class="modal-cta-btn" href="#" target="_blank" rel="noopener noreferrer">Take me there</a>
+                </div>
+            </div>
+            </dialog>
+
+
+
+</main>
+
+
+
+    <footer> 
+        <p>&copy; Disclaimer: I do not own any of the featured web novels, webcomics, games, movies, anime, or promotional images; all rights belong to their respective owners. Only the website design, favicon, and my personal commentary are my own creations.</p>
+    </footer>
+
+
+
+
+</body>
+</html>
+
