@@ -6,6 +6,7 @@
     <title>Per.Web</title>
     <link rel="stylesheet" href="CSS Files/library-sec.css">
     <link rel="icon" href="img/icon.png">
+    <script src="Javascript files/librarysec.js" defer></script>
 </head>
 <body>
     
@@ -13,17 +14,57 @@
     <h1 class="Webname"> Per.Web （*＾-＾*）</h1>
     <nav> 
         <a href="index.html" id="home"class="link"> Home </a>
-        <a href="DevNotes.html"id="devnote" class="link"> Dev-Notes</a>
         <a href="about.html"id="about" class="link"> About </a>
+        <a href="DevNotes.html"id="devnote" class="link"> Release-Notes</a>
         <a href="library-sec.html" id="corner"class="link"> The Corner </a>
     </nav>
 </header>
    
 
-        
-    <div class="box-container">
-        <h2 class="Title1"> Categories (´▽`ʃ♡ƪ) </h> 
+<main>
+    <!-- Search Dropdown -->
+    <div class="search-wrapper">
+    <div class="search-dropdown" id="categoryDropdown">
+    <div class="search-input-box">
+        <button type="button" id="searchToggle" aria-label="Open category search">
+            <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" xmlns="http://w3.org">
+                <defs>
+                    <linearGradient id="perwebGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#f86161">
+                            <animate attributeName="stop-color" values="#f86161;#ffca56;#48dbfb;#f86161" dur="4s" repeatCount="indefinite" />
+                        </stop>
+                        <stop offset="50%" stop-color="#ffca56">
+                            <animate attributeName="stop-color" values="#ffca56;#48dbfb;#f86161;#ffca56" dur="4s" repeatCount="indefinite" />
+                        </stop>
+                        <stop offset="100%" stop-color="#48dbfb">
+                            <animate attributeName="stop-color" values="#48dbfb;#f86161;#ffca56;#48dbfb" dur="4s" repeatCount="indefinite" />
+                        </stop>
+                    </linearGradient>
+                </defs>
+                    <circle cx="11" cy="11" r="7" stroke="url(#perwebGradient)" stroke-width="2.6" stroke-linecap="round" />
+                    <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="url(#perwebGradient)" stroke-width="2.6" stroke-linecap="round" />
+            </svg>
+        </button>
+                <input 
+                    type="text" 
+                    id="categoryInput" 
+                    placeholder="Filter Categories (´▽`ʃ♡ƪ)" 
+                    autocomplete="off"
+                >
+                <button type="button" id="clearSearch" title="Show all">✕</button>
+        </div>
+            
+            <ul class="dropdown-list" id="dropdownList">
+                <li data-value="all">All Categories</li>
+                <li data-value="web-novels">Web-Novels</li>
+                <li data-value="web-comics/mangas">Web-Comics/Mangas</li>
+                <li data-value="anime">Anime</li>
+                <li data-value="video games">Video Games</li>
+                <li data-value="movies">Movies</li>
+            </ul>
+        </div>
     </div>
+
 
     <!-- Cards  -->
             <div class="card-container">
@@ -73,9 +114,7 @@
                 </div>
 
             </div> <!-- Cards closing tag is here -->
-
-
-
+</main>
 
 
 
@@ -86,6 +125,7 @@
 
     <footer> 
         <p>&copy; 2026 Per.Web </p>
+        <p id="footer-disclaimer">Disclaimer: I do not own any of the featured web novels, webcomics, games, movies, anime, or promotional images; all rights belong to their respective owners. Only the website design, favicon, and my personal commentary are my own creations. </p>
     </footer>
 
 

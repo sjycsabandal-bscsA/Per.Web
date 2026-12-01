@@ -18,6 +18,21 @@
     </nav>
 </header>
 
+ <!-- *Search Box here -->
+ <div class="search-container">
+    <div class="search-box">
+      <input 
+        type="text" 
+        id="tag-search" 
+        placeholder="Search by tag (e.g., fantasy)..." 
+        aria-label="Search stories by tag"
+        autocomplete="off"
+      >
+      <button type="button" id="clear-search" class="clear-btn" aria-label="Clear search">&times;</button>
+      <ul id="tag-suggestions" class="suggestions-list"></ul>
+    </div>
+  </div>
+
 <main class="library-grid">
 
 
@@ -127,7 +142,7 @@
 
 
     <footer> 
-        <p>&copy; Disclaimer: I do not own any of the featured web novels, webcomics, games, movies, anime, or promotional images; all rights belong to their respective owners. Only the website design, favicon, and my personal commentary are my own creations.</p>
+        <p id="footer-disclaimer">&copy; Disclaimer: I do not own any of the featured web novels, webcomics, games, movies, anime, or promotional images; all rights belong to their respective owners. Only the website design, favicon, and my personal commentary are my own creations.</p>
     </footer>
 
 

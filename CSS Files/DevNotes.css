@@ -44,8 +44,9 @@ footer {
 
 
 header {
+    position: sticky;
     top: 0;
-    
+    z-index: 1000;
 }
 
 
@@ -104,19 +105,18 @@ header {
 
 
 
-nav{
+nav {
     background-color: #ffffff;
     color: #571ab2;
-    padding: 0.5em;
+    padding: 0.5rem 0.5rem;
     border-bottom: 2px solid #0f3132;
     display: flex;
     justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.75rem;
 }
 
-main {
-    flex-grow: 1;
-    text-align: left;
-}
 
 .Webname {
     font-family: "Fuzzy Bubbles", sans-serif;
@@ -125,12 +125,28 @@ main {
 }
 
 footer {
+    position: fixed;
     bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 0.4rem 0.75rem;
+}
+
+#footer-disclaimer {
+    font-size: 0.75em;
+}
+
+
+main {
+    flex-grow: 1;
+    width: 100%;
+    padding-bottom: 4.5rem; 
 }
 
 /* NOTE BOARD CONTAINER */
 .container {
-    background-color: transparent; /* Lets your body radial gradient show through */
+    width: 100%;
     max-width: 900px;
     margin: 2rem auto;
     padding: 0 1.5rem;
@@ -187,3 +203,25 @@ footer {
 }
 
 
+/* *Responsive adjustments for smaller screens: coming soon */
+
+@media (max-width: 600px) {
+    .Webname {
+        font-size: 1.45rem;
+        padding: 0.75rem 0.5rem;
+    }
+
+    nav {
+        font-size: 0.85rem;
+    }
+
+    .container {
+        margin: 1.25rem auto;
+        padding: 0 1rem;
+    }
+
+    .note-card {
+        padding: 1rem;
+        box-shadow: 3px 3px 0px #0f3132;
+    }
+}

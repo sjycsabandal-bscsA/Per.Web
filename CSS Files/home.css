@@ -138,6 +138,10 @@ main {
     flex-direction: column;
 }
 
+#footer-disclaimer {
+    font-size: 0.75em;
+}
+
 
 
 
@@ -166,11 +170,26 @@ main {
 
 /* Mobile-specific adjustments 4 smol screens */
 @media (max-width: 600px) {
-    .welcome-banner {
-        top: 0.75rem;
-        width: 94%;
-        padding: 0.65rem 0.85rem;
-        font-size: 0.82rem;  /* Slightly more compact text for phones */
+    .Webname {
+        font-size: 1.4rem;
+        padding: 0.65rem 0.5rem;
+    }
+
+    nav {
+        padding: 0.45em 0.25em;
+        font-size: 0.85rem;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+
+    footer {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    #footer-disclaimer {
+        font-size: 0.68rem;
+        line-height: 1.3;
     }
 }
 

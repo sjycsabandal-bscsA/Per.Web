@@ -12,11 +12,18 @@
 
 /* GENERAL STYLES*/
 body {
-    font: 1rem;
+    font-size: 1rem;
     min-height: 100dvh;
     font-family: "Lexend", sans-serif;
-    background-color: whitesmoke;     
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
 }
+
+main {
+    flex: 1;
+}
+
 
 header, 
 footer { 
@@ -41,6 +48,7 @@ footer {
 
 header {
     top: 0;
+    z-index: 1000;
 }
 
 
@@ -110,41 +118,14 @@ nav{
     padding: 1rem;
     text-align: center;
 }
+
 footer {
     bottom: 0;
 }
 
-
-/* this is just where i do what's on top of the cards.*/
-
-.box-container {
-    display:flex;
-    justify-content: center;
-    margin-top: 50px;
-    font-size: 1rem;
+#footer-disclaimer {
+    font-size: 0.75em;
 }
-
-.box-container{
-    background: linear-gradient(90deg, #f86161, #ffca56, #48dbfb, #ff6b6b);
-    background-size: 300% 300%;
-    
-    /* Clip the background to the text shape */
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    
-    /* Apply the animation */
-    animation: gradientShift 4s ease infinite;
-    }
-
-    @keyframes gradientShift {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-}
-
-
-
 
 
 
@@ -250,4 +231,143 @@ footer {
 
 
 
+/* *Custom Search Dropdown (Upper Left) */
 
+/* Sits below <nav> in normal document flow (not sticky) */
+.search-wrapper {
+    position: relative;
+    z-index: 10; /* Lower than header's 1000 so header floats over it */
+    padding: 16px 0 0 24px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+/* Compact pill that expands smoothly when clicked */
+.search-dropdown {
+    position: relative;
+    width: 42px;
+    max-width: calc(100vw - 48px);
+    font-family: "Lexend", sans-serif;
+    transition: width 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.search-dropdown.expanded {
+    width: 280px;
+}
+
+.search-input-box {
+    display: flex;
+    align-items: center;
+    background-color: #fbffff;
+    border: 2px solid #00f7ff;
+    border-radius: 20px;
+    height: 38px;
+    padding: 0 6px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    transition: border-color 0.3s ease;
+}
+
+.search-dropdown.expanded .search-input-box {
+    border-color: #f86161;
+    padding: 0 12px;
+}
+
+#searchToggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+}
+
+#searchToggle:hover {
+    transform: scale(1.12);
+}
+
+.search-icon {
+    display: block;
+}
+
+#categoryInput {
+    width: 0;
+    opacity: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    font-family: "Lexend", sans-serif;
+    font-size: 0.9rem;
+    color: #0f3132;
+    outline: none;
+    transition: opacity 0.25s ease 0.1s;
+}
+
+.search-dropdown.expanded #categoryInput {
+    width: 100%;
+    opacity: 1;
+    padding: 6px 8px;
+}
+
+#clearSearch {
+    background: none;
+    border: none;
+    color: #7c7c7c;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: none;
+    flex-shrink: 0;
+}
+
+#clearSearch:hover {
+    color: #dc3b3b;
+}
+
+.dropdown-list {
+    display: none;
+    position: absolute;
+    top: 115%;
+    left: 0;
+    width: 100%;
+    min-width: 240px;
+    background-color: #fbffff;
+    border: 2px solid #00f7ff;
+    border-radius: 12px;
+    list-style: none;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    z-index: 20; /* Above cards, still below header's 1000 */
+}
+
+.dropdown-list.show {
+    display: block;
+}
+
+.dropdown-list li {
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    color: #0f3132;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-list li:hover {
+    background: linear-gradient(90deg, #f86161, #ffca56, #48dbfb, #ff6b6b);
+    background-size: 300% 300%;
+    animation: gradientShift 4s ease infinite;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.search-dropdown.expanded {
+    width: 310px; /* kaomoji fits cleanly inside */
+}
+
+#categoryInput::placeholder {
+    color: #5a7d7e;
+    font-size: 0.85rem;
+}

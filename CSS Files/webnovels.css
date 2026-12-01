@@ -137,6 +137,9 @@ footer {
     grid-template-columns: repeat(4, 1fr);
     gap: 24px 16px;
   }
+  #footer-disclaimer {
+    font-size: 0.75em;
+  }
 }
 
 @media (min-width: 900px) {
@@ -348,4 +351,93 @@ footer {
   margin: 0;
   max-height: 180px;
   overflow-y: auto;
+}
+
+
+/* Search Bar */
+.search-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px 16px 0 16px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.search-box {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+}
+
+#tag-search {
+  width: 100%;
+  padding: 8px 32px 8px 14px; /* Extra right padding for the X button */
+  font-family: "Lexend", sans-serif;
+  font-size: 0.85rem;
+  color: #121212;
+  background-color: #ffffff;
+  border: 1.5px solid #dcdcdc;
+  border-radius: 999px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#tag-search:focus {
+  border-color: #00f7ff;
+  box-shadow: 0 2px 8px rgba(0, 247, 255, 0.2);
+}
+
+#tag-search::placeholder {
+  color: #888888;
+}
+
+/* Clear (X) Button */
+.clear-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  line-height: 1;
+  color: #888888;
+  cursor: pointer;
+  display: none; /* Hidden until user types */
+  padding: 0 4px;
+}
+
+.clear-btn:hover {
+  color: #121212;
+}
+
+/* Autocomplete Dropdown */
+.suggestions-list {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #dcdcdc;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  list-style: none;
+  margin: 0;
+  padding: 4px 0;
+  z-index: 98; /* Just below sticky nav (z-index: 99) */
+  display: none;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.suggestions-list li {
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  color: #121212;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.suggestions-list li:hover {
+  background-color: #f2f2f2;
 }
