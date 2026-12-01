@@ -23,6 +23,7 @@ body {
 header, 
 footer { 
     position: sticky;
+    z-index: 1000;
     background-color: #e55858ae;
     color: #fffefc;
     text-align: center;
